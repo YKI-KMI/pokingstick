@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --color-felt-950: #04100d;
+  --color-felt-900: #071813;
+  --color-felt-800: #0b241c;
+  --color-felt-700: #103327;
+  --color-felt-600: #164a38;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-felt-950);
+  color: #e6f2ee;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
